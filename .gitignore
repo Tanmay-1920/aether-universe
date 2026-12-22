@@ -1,0 +1,41 @@
+# Dependencies
+node_modules
+
+# Build outputs
+dist
+dist-ssr
+*.tsbuildinfo
+
+# Local env & secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+.npmrc
+credentials*.json
+secrets*.json
+*.local
+
+# Tests, coverage & generated artifacts
+coverage
+playwright-report
+test-results
+e2e/screenshots/
+playwright/.cache/
+blob-report/
+playwright/.auth/
+
+# Caches & OS metadata
+.vite
+*.log
+.DS_Store
+Thumbs.db
+.cache/
+.tmp/
+tmp/
+*.tmp
+*.temp
+*.swp
+*~
